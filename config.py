@@ -9,28 +9,16 @@ CONFIGS = [
             'group-title="🇷🇺Федеральные"', 'group-title="📻Радио"', 'group-title="👁Информационные"',
             'group-title="🔎‍Познавательные"', 'group-title="🤣Развлекательные"', 'group-title="🎶Музыкальные"',
             'group-title="⛹🏿Спортивные"', 'group-title="🧒Детские"', 'group-title="🎦📺Фильмы 🔹 Сериалы"',
-            'group-title="🎬Kinowalk TV  Not 24-7"', 'group-title="Познавательные"', 'group-title="Развлекательные"',
-            'group-title="Музыкальные"', 'group-title="Спорт"', 'group-title="Детские"', 'group-title="Кино"',
-            'group-title="Rutube (VPN)"', 'group-title="Квант-Телеком (VPN 🇷🇺)"', 'group-title="Turon Media (VPN)"',
-            'group-title="Uplink (VPN)"', 'group-title="Оргтехсервис (VPN)"', 'group-title="Internet42 LLC"'
+            'group-title="🎬Kinowalk TV  Not 24-7"', 'group-title="Rutube (VPN)"', 'group-title="Оргтехсервис (VPN)"','group-title="ANTENNA (VPN)"', 'group-title="КАДР (VPN)"', 'group-title="Vivacom (VPN)"', 
+            'group-title="АСАРТА (🇷🇺VPN)"','group-title="Rutube (VPN)"', 'group-title="Оргтехсервис (VPN)"', 
+            'group-title=""', 'group-title=""','group-title=""'
         ],
         "group_renames": {
         },
         "exclude_channels": [
-            ('Internet42 LLC', 'ТНТ4'), ('Internet42 LLC', 'Театр'), ('Internet42 LLC', 'Телекафе'),
-            ('Internet42 LLC', 'Cartoon Network'), ('Uplink (VPN)', 'Живи'), 
-            ('Uplink (VPN)', 'Новое телевидение'),
-            ('Turon Media (VPN)', 'Discovery Science'), ('Turon Media (VPN)', 'ТНТ Music'),
-            ('Turon Media (VPN)', 'Globus Music'), ('Turon Media (VPN)', '1HD'),
-            ('Turon Media (VPN)', 'Fox News'), ('Квант-Телеком (VPN 🇷🇺)', 'Авто Плюс'),
-            ('Turon Media (VPN)', 'Первый канал HD'), ('Rutube (VPN)', 'CGTN Русский'), ('Rutube (VPN)', 'Плюс минус 16'),
-            ('Rutube (VPN)', 'РБК'), ('Rutube (VPN)', 'Илли ТВ'), ('Rutube (VPN)', 'ТОЛК'),
-            ('Квант-Телеком (VPN 🇷🇺)', 'Big Planet'), ('Квант-Телеком (VPN 🇷🇺)', 'Моя планета'),
-            ('Квант-Телеком (VPN 🇷🇺)', 'TV XXI'), ('Квант-Телеком (VPN 🇷🇺)', 'КИНОСЕРИЯ'),
-            ('Квант-Телеком (VPN 🇷🇺)', 'Индия'), ('Квант-Телеком (VPN 🇷🇺)', 'МУЛЬТ'), 
-            ('Квант-Телеком (VPN 🇷🇺)', 'Матч! Арена'), ('Квант-Телеком (VPN 🇷🇺)', 'MMA-TV.COM'),
-            ('Квант-Телеком (VPN 🇷🇺)', 'KHL'), ('Квант-Телеком (VPN 🇷🇺)', 'Aiva')
-        ],
+            ('Rutube (VPN)', 'CGTN Русский'), ('Rutube (VPN)', 'Плюс минус 16'),
+            ('Rutube (VPN)', 'РБК'), ('Rutube (VPN)', 'Илли ТВ'), ('Rutube (VPN)', 'ТОЛК')
+            ],
         "exclude_url_keywords": [
             #"stream8.cinerama.uz",
             "31.210.208.171",
@@ -91,6 +79,7 @@ CONFIGS = [
         ],
         "target_groups": [
             'group-title="🐺🐰Ну Погоди!"',
+            'group-title="ТОМ И ДЖЕРРИ"',
             'group-title="Наши Мультфильмы"',
             'group-title="👶Наши Мультфильмы"',
             'group-title="Мультфильмы"'
@@ -99,7 +88,7 @@ CONFIGS = [
             "Наши Мультфильмы": "👶Наши Мультфильмы"
         },
         "exclude_groups": [
-            "ТОМ И ДЖЕРРИ"  # <-- Теперь мы исключаем всю группу целиком
+            #"ТОМ И ДЖЕРРИ"  <-- Теперь мы исключаем всю группу целиком
         ],
         "exclude_channels": [],
         "exclude_url_keywords": [],
