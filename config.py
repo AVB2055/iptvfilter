@@ -10,13 +10,13 @@ CONFIGS = [
             'group-title="🔎‍Познавательные"', 'group-title="🤣Развлекательные"', 'group-title="🎶Музыкальные"',
             'group-title="⛹🏿Спортивные"', 'group-title="🧒Детские"', 'group-title="🎦📺Фильмы 🔹 Сериалы"',
             'group-title="🎬Kinowalk TV  Not 24-7"', 'group-title="Rutube (VPN)"', 'group-title="Оргтехсервис (VPN)"', 
-            'group-title=""', 'group-title=""','group-title=""'
+            'group-title="Datacamp Limited"', 'group-title="Инт-тв (VPN)"','group-title=""'
         ],
         "group_renames": {
         },
         "exclude_channels": [
             ('Rutube (VPN)', 'CGTN Русский'), ('Rutube (VPN)', 'Плюс минус 16'),
-            ('Rutube (VPN)', 'РБК'), ('Rutube (VPN)', 'Илли ТВ'), ('Rutube (VPN)', 'ТОЛК')
+            ('Rutube (VPN)', 'РБК'), ('Rutube (VPN)', 'Илли ТВ'), ('Rutube (VPN)', 'ТОЛК'), ('Datacamp Limited', 'Kinojam 2')
             ],
         "exclude_url_keywords": [
             #"stream8.cinerama.uz",
