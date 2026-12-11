@@ -74,11 +74,13 @@ for config in CONFIGS:
                     is_target = False
                     continue
                 
-                # Очищаем текущую строку от невидимых символов и проверяем
-                clean_current_group = clean_string(current_group)
+                # --- УЛУЧШЕННАЯ ПРОВЕРКА ГРУППЫ (С ОЧИСТКОЙ ОТ СКРЫТЫХ СИМВОЛОВ И ПРОБЕЛОВ) ---
+                clean_current_group = clean_string(current_group).strip()
+                clean_target_groups = [clean_string(g).strip() for g in config["target_groups"]]
                 
-                if any(clean_current_group in clean_string(target) for target in clean_target_groups):
-                    is_target = True
+                # Сравниваем точное совпадение тега, игнорируя лишние пробелы
+                is_target = any(f'group-title="{clean_current_group}"' in g for g in clean_target_groups)
+                # ---------------------------------------------------------------------------------
                 
                 if current_group in config["group_renames"]:
                     new_group = config["group_renames"][current_group]
