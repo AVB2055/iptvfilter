@@ -1,5 +1,18 @@
 import urllib.request
-from config import CONFIGS  # <-- ДОБАВЬТЕ ЭТУ СТРОКУ
+import re
+from config import CONFIGS
+
+# ==========================================================
+# ФУНКЦИЯ ОЧИСТКИ ОТ НЕВИДИМЫХ СИМВОЛОВ
+# ==========================================================
+INVISIBLE_CHARS = ["\u200b", "\u200c", "\u200d", "\u2060", "\ufeff"]
+
+def clean_string(text):
+    if not text:
+        return text
+    for char in INVISIBLE_CHARS:
+        text = text.replace(char, "")
+    return re.sub(r'\s+', ' ', text).strip()
 
 # ==========================================================
 # ШАГ 1: Строгая проверка конфига перед запуском
@@ -10,17 +23,6 @@ for config in CONFIGS:
         if not isinstance(item, (list, tuple)) or len(item) != 2:
             raise ValueError(f"❌ Ошибка в '{config['output_file']}': элемент должен быть кортежем из 2 элементов. Получено: {item}")
 print("✅ Конфигурация валидна, ошибок формата нет.\n")
-print("🔍 Проверка конфигурации...")
-# ==========================================================
-# ШАГ 1: Строгая проверка конфига перед запуском
-# ==========================================================
-print("🔍 Проверка конфигурации...")
-for config in CONFIGS:
-    for item in config.get("exclude_channels", []):
-        if not isinstance(item, (list, tuple)) or len(item) != 2:
-            raise ValueError(f"❌ Ошибка в '{config['output_file']}': элемент должен быть кортежем из 2 элементов. Получено: {item}")
-print("✅ Конфигурация валидна, ошибок формата нет.\n")
-
 
 # ==========================================================
 # ШАГ 2: Основной цикл обработки
@@ -30,9 +32,12 @@ for config in CONFIGS:
     print(f"🚀 Начинаем сборку: {config['output_file']}")
     print(f"{'='*50}")
     
+    # Заранее очищаем все целевые группы от скрытых символов
+    clean_target_groups = [clean_string(g) for g in config["target_groups"]]
+    
     result = ["#EXTM3U"]
     seen_urls = set()
-    excluded_count = 0  # Счетчик исключений
+    excluded_count = 0
     
     for url in config["sources"]:
         print(f"  📥 Обработка источника: {url}")
@@ -40,7 +45,6 @@ for config in CONFIGS:
         
         try:
             with urllib.request.urlopen(req, timeout=30) as response:
-            # with urllib.request.urlopen(req) as response:
                 text = response.read().decode('utf-8', errors='ignore')
         except Exception as e:
             print(f"  ❌ Ошибка скачивания {url}: {e}")
@@ -70,10 +74,10 @@ for config in CONFIGS:
                     is_target = False
                     continue
                 
-                is_target = any(group in clean for group in config["target_groups"])
+                # Очищаем текущую строку от невидимых символов и проверяем
+                clean_current_group = clean_string(current_group)
                 
-                is_target = any(group in clean for group in config["target_groups"])
-                if current_group and any(current_group in target for target in config["target_groups"]):
+                if any(clean_current_group in clean_string(target) for target in clean_target_groups):
                     is_target = True
                 
                 if current_group in config["group_renames"]:
@@ -87,7 +91,9 @@ for config in CONFIGS:
                 if group_name in config["group_renames"]:
                     group_name = config["group_renames"][group_name]
                 
-                if any(group_name in target or f'group-title="{group_name}"' in target for target in config["target_groups"]):
+                clean_group_name = clean_string(group_name)
+                
+                if any(clean_group_name in clean_string(target) for target in clean_target_groups):
                     is_target = True
                 
                 current_group = group_name
