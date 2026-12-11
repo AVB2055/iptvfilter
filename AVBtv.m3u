@@ -449,6 +449,182 @@ https://kinowalk.hopto.org/kinoteka_full_hd_top_live
 https://kinowalk.hopto.org/kinofon_live
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/397?unique=2026-09-26+12%3A23%3A29.559068&access_token=a790e444-cc11-40ea-9c11-056bd845b688" group-title="🎬Kinowalk TV  Not 24-7" ,STRIMACH 🧒-🌑
 http://kinowalk.hopto.org/strimach_live
+#EXTINF:-1 group-title="🛡️Дубль",Первый канал (копия 1)
+http://31.131.141.195:8000/play/1010/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Россия 1 (копия 1)
+http://31.131.141.195:8000/play/1020/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Матч ТВ (копия 1)
+http://31.131.141.195:8000/play/1030/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,НТВ (копия 1)
+http://31.131.141.195:8000/play/1040/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,НТВ (копия 2)
+http://cdn.ntv.ru/ntv0/tracks-v3a1/mono.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,НТВ HD (копия 3)
+http://cdn2.ntv.ru/ntv0_hd/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Россия К (копия 1)
+http://31.131.141.195:8000/play/1060/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,ОТР HD (копия 1)
+http://31.131.141.195:8000/play/1090/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,ТВЦ (копия 2)
+http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Спас (копия 1)
+http://31.131.141.195:8000/play/2020/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль",СПАС (копия 2)
+http://tvspas.mediacdn.ru/cdn/spas/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,СТС (копия 1)
+http://tshift-1.telecoma.tv/sts/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Домашний (копия 1)
+http://ndv27.ottolok.net/iptv/ZPGLC3XBGUNULA/15116/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,ТВ3 (копия 1)
+http://31.131.141.195:8000/play/a002/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Пятница (копия 1)
+http://31.131.141.195:8000/play/2060/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Пятница! (копия 2)
+https://vod.tuva.ru/friday/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Звезда (копия 1)
+http://31.131.141.195:8000/play/2070/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Звезда (копия 2)
+http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Звезда HD (копия 3)
+http://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Мир (копия 1)
+http://31.131.141.195:8000/play/a003/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,ТНТ (копия 1)
+http://31.131.141.195:8000/play/2090/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,МузТВ (копия 1)
+http://31.131.141.195:8000/play/2100/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,2x2 (копия 1)
+https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=hwyoufQp4n4DEevoTh79AQ&e=2068506934&scheme=https
+#EXTINF:-1 group-title="🛡️Дубль" ,360.RU (копия 1)
+https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,360.RU (копия 2)
+https://edge-tv-ll.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/0.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,360 HD (копия 3)
+https://edge-tv-ll.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/1080.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,360° Новости HD (копия 4)
+https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/1080.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,CGTN HD (копия 1)
+https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,TV BRICS (копия 1)
+http://rusbrics.mediacdn.ru/cdn/brics/russian/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,TV BRICS Russia (копия 2)
+https://brics.bonus-tv.ru/cdn/brics/russian/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Известия HD (копия 1)
+http://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Известия (копия 2)
+http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Мир 24 HD (копия 1)
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Мир 24 HD (копия 2)
+http://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Москва 24 (копия 1)
+https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
+#EXTINF:-1 group-title="🛡️Дубль" ,ОСН HD (копия 1)
+http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,РБК HD (копия 1)
+http://online.video.rbc.ru/online/rbctv_1080p/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,РБК HD (копия 2)
+http://online.video.rbc.ru/online2/rbctv_1080p/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,RT Д HD (копия 1)
+http://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,RT Док (копия 2)
+http://rt-doc.rttv.com/dvr/rtdru/rtdru720.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,RT Documentary Russian (копия 3)
+https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,RTД (копия 4)
+https://streaming.televizor-24-tochka.ru/live/554.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Красная линия (копия 1)
+https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,NANO (копия 2)
+https://bl.rutube.ru/livestream/cf958b6c9ae4504be5fc2c1de358a017/index.m3u8?s=JvmA6ABMzxZ5pFsbhOeT7A&e=2069068450&scheme=https
+#EXTINF:-1 group-title="🛡️Дубль" ,Нано ТВ FD (копия 3)
+https://bl.rutube.ru/livestream/cf958b6c9ae4504be5fc2c1de358a017/index.m3u8?s=u9K363mAbHBgHUInW6405g&e=2066519761&scheme=https
+#EXTINF:-1 group-title="🛡️Дубль" ,Большая Азия HD (копия 1)
+http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Звезда Плюс HD (копия 1)
+http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Звезда Плюс HD (копия 2)
+http://tvchannelstream1.tvzvezda.ru/cdn/zvezdaplus/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Крик-ТВ HD (копия 1)
+http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,НТВ Стиль (копия 1)
+http://cdn.ntv.ru/th_style/mono.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,НТВ Стиль (копия 2)
+http://cdn2.ntv.ru/th_style/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Неизвестная россия HD (копия 1)
+http://cdn2.ntv.ru/unknown_russia/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Неизвестная Россия (копия 2)
+https://cdn.ntv.ru/unknown_russia/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Неизвестная Россия HD (копия 3)
+https://cdn.ntv.ru/unknown_russia/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Продвижение (копия 1)
+http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,ПРОДВИЖЕНИЕ (копия 2)
+http://prodvizhenie.bonus-tv.ru/cdn/prodvizhenie/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9NC8xMy8yMDI1IDEyOjQ5OjM0IEFNJmhhc2hfdmF1bHVlPUgvblRCRHEyTHg4WkRvNzBVcElQQ0E9PSZ2YWxpZG1pbnV0ZXM9NDgw
+#EXTINF:-1 group-title="🛡️Дубль" ,Продвижение HD (копия 3)
+https://bl.rutube.ru/livestream/ff5c11c9a51750f5d33427762abc315c/index.m3u8?s=IBzoayhf0EhnnlzfDnDidg&e=2066519813&scheme=https
+#EXTINF:-1 group-title="🛡️Дубль" ,Просвещение (копия 44)
+http://cdn-01.bonus-tv.ru/prosveschenie_edge/tracks-v1a1/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Просвещение (alt2  из 5)
+http://cdn-01.bonus-tv.ru/prosveschenie_edge/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,РЖД HD (копия 1)
+http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Тайна HD (копия 1)
+https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=GmFSizHee8DpOJI6J0bwMA&e=2067815807&scheme=https
+#EXTINF:-1 group-title="🛡️Дубль" ,Тайна (копия 2)
+https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=V1-tEw5Cpojw6jhxNF9IMw&e=2066519764&scheme=https
+#EXTINF:-1 group-title="🛡️Дубль" ,Калейдоскоп ТВ (копия 1)
+http://serv25.vintera.tv:8081/kaleidoscop/kaleidoscop_sd/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Твоё ТВ HD (копия 1)
+http://tvoetv.space:8080/tvoetv/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Твоё ТВ HD (копия 2)
+https://tvoetv.space/tvoetv/video.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Твое ТВ HD-Юмор HD (копия 1)
+http://tvoetv.space:8080/tvoetv_humor/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Твоё ТВ HD Юмор (копия 2)
+http://tvoetv.space:8080/tvoetv_humor/video.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,ТНТ4 HD (копия 1)
+https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=33h8x0WD4pYRIQ77h5Wg_Q&e=2066519752&scheme=https
+#EXTINF:-1 group-title="🛡️Дубль" ,Ю HD (копия 1)
+http://cdn-01.bonus-tv.ru/u/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,CHD-TV Rock (копия 1)
+http://194.26.229.213/chdtv_rock/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Kiss TV (копия 1)
+http://livestream.siliconweb.com/live/kissfm/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Krone hit HD (копия 1)
+https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Шансон ТВ (копия 1)
+http://hls-shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Старт Баскет HD (копия 1)
+https://bl.webcaster.pro/media/playlist/free_621d169e5c631c638136df3cb136c5c9/33_68881676/1080p/b32eaae5fbf1d2b8211543566a1d9a78/4914392769.m3u8?
+#EXTINF:-1 group-title="🛡️Дубль" ,Старт Триумф HD (копия 1)
+https://bl.webcaster.pro/media/playlist/free_672d700f2f9510be660253786e4406fe_hd/33_85479982/1080p/4eaec8986e2012fb936478856fbf3b4b/4818731006.m3u8?live=15&ref=https://tvstart.ru/ru/pages/start-triumph
+#EXTINF:-1 group-title="🛡️Дубль" ,Старт Триумф (копия 2)
+https://bl.webcaster.pro/media/playlist/free_672d700f2f9510be660253786e4406fe_hd/33_85479982/480p/4eaec8986e2012fb936478856fbf3b4b/4818731006.m3u8?live=15&ref=https://tvstart.ru/ru/pages/start-triumph
+#EXTINF:-1 group-title="🛡️Дубль" ,Mr.Bean Cartoon (копия 1)
+https://bl.rutube.ru/livestream/0e9e44725d5d5ab7ee92c10b40215419/index.m3u8?s=PKlr1KsTF2d2tE-J0_gjZw&e=2067815808&scheme=https
+#EXTINF:-1 group-title="🛡️Дубль" ,Смайл ТВ SD (копия 1)
+https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=YAP6H4HdmLiQ3ji9VIdFbg&e=2066519845&scheme=https
+#EXTINF:-1 group-title="🛡️Дубль" ,Смайл ТВ HD (копия 2)
+https://5d23269b3ec0c.streamlock.net/WEB_Smilik/Smilik.stream/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,Киножелезо HD (копия 1)
+https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=ef6_lx1jeE7fA4D_mGr-tQ&e=2067815807&scheme=https
+#EXTINF:-1 group-title="🛡️Дубль" ,Киножелезо HD (копия 2)
+https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=gMBYxSllxsSYVvLG71o4eg&e=2066519765&scheme=https
+#EXTINF:-1 group-title="🛡️Дубль" ,Киножелезо (копия 3)
+https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=mPZ2z97b3j24PKD8bwFUzA&e=2069068451&scheme=https
+#EXTINF:-1 group-title="🛡️Дубль" ,НТВ Сериал (копия 1)
+http://cdn.ntv.ru/th_serial/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,НТВ Сериал HD (копия 3)
+https://cdn.ntv.ru/th_serial/playlist.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,НТВ Балабол (копия 1)
+https://cdn-dvr.ntv.ru/Balabol/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,НТВ Невский (копия 1)
+https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,НТВ Сериалы Невский HD (копия 2)
+https://cdn-dvr.ntv.ru/Nevskiy/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="🛡️Дубль" ,НТВ Первый отдел (копия 1)
+https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8
 #EXTINF:-1  group-title="Оргтехсервис (VPN)",Первый канал
 https://flussonic.mkpnet.ru/tv-4f9598ab5f91dca4/video.m3u8
 #EXTINF:-1  group-title="Оргтехсервис (VPN)",Россия 1
