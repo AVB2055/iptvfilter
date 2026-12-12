@@ -18,8 +18,7 @@ CONFIGS = [
             ('Rutube (VPN)', 'CGTN Русский'), ('Rutube (VPN)', 'Плюс минус 16'),
             ('Rutube (VPN)', 'РБК'), ('Rutube (VPN)', 'Илли ТВ'), ('Rutube (VPN)', 'ТОЛК'),
             ('Rutube (VPN)', 'Буряад ТВ'), ('Rutube (VPN)', 'Прима')
-)
-            ],
+        ],
         "exclude_url_keywords": [
             #"stream8.cinerama.uz",
             "31.210.208.171",
