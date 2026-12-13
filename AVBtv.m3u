@@ -91,6 +91,10 @@ http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?s=VqspvlW-ypxFeER1lqbuOw&e=2067815826&scheme=https
 #EXTINF:-1  tvg-id="DumaTV.ru@SD" tvg-logo="https://i.imgur.com/JvlO3PU.png" group-title="👁Информационные",Дума ТВ
 http://185.23.80.23:8080/DumaTV/index.m3u8
+#EXTINF:-1  tvg-id="OplotTV.ru@SD" tvg-logo="https://i.imgur.com/RvUkId2.png" group-title="👁Информационные",Оплот ТВ [Geo-blocked]
+http://31.131.139.253:9002/oplot_hd/index.m3u8
+#EXTINF:-1  tvg-id="TsargradTV.ru@SD" tvg-logo="https://i.imgur.com/34RINpb.png" group-title="👁Информационные",Tsargrad TV (1080p) [Geo-blocked]
+https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https
 #EXTINF:-1  tvg-id="Nano.ru@HD" tvg-logo="https://i.imgur.com/dYj3XDa.png" group-title="🔎Познавательные",Nano HD
 http://185.23.80.23:8080/NANO_HD/index.m3u8
 #EXTINF:-1  group-title="🔎Познавательные",Rutube TV
@@ -188,6 +192,8 @@ https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 #EXTINF:-1  tvg-id="Telecafe.ru@SD" tvg-logo="https://i.imgur.com/1H3h1HL.png" group-title="🔎Познавательные",Телекафе
 #EXTVLCOPT:http-user-agentlla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8
+#EXTINF:-1  tvg-id="SmotrimChestnyyDetektiv.ru@SD" tvg-logo="https://cdn-st3.smotrim.ru/vh/pictures/svg/444/241/8.svg" group-title="🔎Познавательные",Смотрим Честный детектив
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
 #EXTINF:-1  tvg-id="2x2.ru@" tvg-logo="https://i.imgur.com/fhQFLEl.png" group-title="🤣Развлекательные",2x2
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
 #EXTINF:-1  group-title="🤣Развлекательные",НТВ конкурс Ты супер !
@@ -1259,8 +1265,6 @@ https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
 http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8
 #EXTINF:-1  tvg-id="360News.ru@SD" tvg-logo="https://i.imgur.com/YXDeX8q.png" group-title="🛡️ Резервные каналы",360 Новости
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
-#EXTINF:-1  tvg-id="OplotTV.ru@SD" tvg-logo="https://i.imgur.com/RvUkId2.png" group-title="👁Информационные",Оплот ТВ [Geo-blocked]
-http://31.131.139.253:9002/oplot_hd/index.m3u8
 #EXTINF:-1  tvg-id="Russia24.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="🛡️ Резервные каналы",Россия 24
 https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
 #EXTINF:-1  tvg-id="VestiFM.ru@HD" tvg-logo="https://i.imgur.com/ZBHqSZj.png" group-title="🛡️ Резервные каналы",Вести FM
@@ -1307,8 +1311,6 @@ http://nashe1.hostingradio.ru:80/nashe-256
 http://dfm.hostingradio.ru/dfm128.mp3
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Радио Мир
 http://icecast-mirtv.cdnvideo.ru:8000/radio_mir_256
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Радио на семи холмах
-http://emgregion.hostingradio.ru:8064/moscow.radio7.mp3
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Радио Шансон
 http://chanson.hostingradio.ru:8041/chanson256.mp3
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Радио Ваня
@@ -1375,8 +1377,6 @@ http://mfe02.cliptv.az/dash/Discovery_Channel_HDqwer456y.ism/playlist.mpd
 http://mfe01.cliptv.az/dash/Oxota_i_Ribalka_SDkjk467.ism/playlist.mpd
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Ностальгия
 http://mfe02.cliptv.az/dash/Nostalgiya_SDhdj020060.ism/playlist.mpd
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Hollywood
-http://mfe01.cliptv.az/dash/Hollywood_SDkhg357.ism/playlist.mpd
 #EXTINF:-1  group-title="🛡️ Резервные каналы",СТС
 http://mfe02.cliptv.az/dash/STS_SDshl247h.ism/playlist.mpd
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Пятница
@@ -1403,8 +1403,6 @@ http://mfe01.cliptv.az/dash/TV_3_SDasdqw3qw.ism/playlist.mpd
 http://mfe02.cliptv.az/dash/TV1000_SDdhopq23e.ism/playlist.mpd
 #EXTINF:-1  group-title="🛡️ Резервные каналы",TV1000 Русское кино
 http://mfe01.cliptv.az/dash/TV1000_Russkoe_Kino_SD_ghhkklhgjh.ism/playlist.mpd
-#EXTINF:-1  group-title="🛡️ Резервные каналы",Кинохит
-http://mfe01.cliptv.az/dash/Kinohit_SDqwecvrt672.ism/playlist.mpd
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Кинопремьера HD
 http://mfe02.cliptv.az/dash/Kinopremiera_HDsdhjop567.ism/playlist.mpd
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Киносемья
@@ -1657,10 +1655,6 @@ http://hls.peers.tv/streaming/songtv_russia/126/copy/playlist.m3u8?token=eyJhbGc
 http://hls.peers.tv/streaming/musboxru/126/vh1w/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3NDMyMzUzMTIsImlhdCI6MTc0MzE0ODkxMiwiY2lkIjo2LCJ1aWQiOjkwNDk2MTg4NSwicmVnIjpmYWxzZSwiaXAiOjMxMTMyMTI5NTcsImFkdWx0IjpmYWxzZX0.f7Vmp49fn8J_79HnNYA5wpaZBToiRX67vL0qZpD8UpA&offset=10
 #EXTINF:-1  group-title="🛡️ Резервные каналы",Смайлик ТВ
 http://hls.peers.tv/streaming/smayliktv/126/tvrecw/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3NDMyMzUzMTIsImlhdCI6MTc0MzE0ODkxMiwiY2lkIjo2LCJ1aWQiOjkwNDk2MTg4NSwicmVnIjpmYWxzZSwiaXAiOjMxMTMyMTI5NTcsImFkdWx0IjpmYWxzZX0.f7Vmp49fn8J_79HnNYA5wpaZBToiRX67vL0qZpD8UpA&offset=10
-#EXTINF:-1  tvg-id="SmotrimChestnyyDetektiv.ru@SD" tvg-logo="https://cdn-st3.smotrim.ru/vh/pictures/svg/444/241/8.svg" group-title="🔎Познавательные",Смотрим Честный детектив
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
-#EXTINF:-1  tvg-id="TsargradTV.ru@SD" tvg-logo="https://i.imgur.com/34RINpb.png" group-title="👁Информационные",Tsargrad TV (1080p) [Geo-blocked]
-https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https
 #EXTINF:-1  tvg-id="NashaTema.ru@SD" tvg-logo="https://i.imgur.com/67ZVDKW.png" group-title="🛡️ Резервные каналы",Nasha Tema (1080p)
 https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
 #EXTINF:-1  tvg-id="NTVLaw.ru@SD" tvg-logo="https://i.imgur.com/3ChnWGg.png" group-title="🛡️ Резервные каналы",NTV Law (576p)
