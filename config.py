@@ -13,7 +13,7 @@ CONFIGS = [
             'group-title="🎬Kinowalk TV  Not 24-7"', 'group-title="Catcast"', 'group-title="Rutube (VPN)"', 
             'group-title="Оргтехсервис (VPN)"', 'group-title="🛡️ Резервные каналы"', 'group-title="🇷🇺Федеральные ✱"',
             'group-title="👁Информационные ✱"', 'group-title="🔎Познавательные ✱"', 'group-title="🤣Развлекательные ✱"'.
-            'group-title="🎶Музыкальные ✱"', 'group-title="⛹🏿Спортивные ✱"', 'group-title="🎦📺Фильмы 🔹 Сериалы ✱"',
+            'group-title="🎶Музыкальные ✱"',
             'group-title=""', 'group-title=""', 'group-title=""'
         ],
         "group_renames": {
