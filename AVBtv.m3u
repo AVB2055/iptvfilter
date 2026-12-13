@@ -259,6 +259,50 @@ http://178.134.1.158:8081/viasatsport/index.m3u8
 https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=62YA56HThqaPRiNQeIIuFA&e=2066519932&scheme=https
 #EXTINF:-1  group-title="⛹🏿Спортивные",Матч Премьер
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",MMA-TV
+http://tv.ttk.mx:9196
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Viasat Sport
+http://tv.ttk.mx:9187
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Матч ТВ
+http://tv.ttk.mx:9002
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Матч Премьер
+http://tv.ttk.mx:10000
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Матч! Арена
+http://tv.ttk.mx:9153
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Матч! Страна
+http://tv.ttk.mx:9154
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Матч! Игра
+http://tv.ttk.mx:9152
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",МАТЧ! БОЕЦ
+http://tv.ttk.mx:9107
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",МАТЧ! ФУТБОЛ 1 HD
+http://tv.ttk.mx:9114
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Матч! футбол 1
+http://tv.ttk.mx:9108
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",МАТЧ! ФУТБОЛ 2 HD
+http://tv.ttk.mx:9111
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Матч! Футбол 3
+http://tv.ttk.mx:9112
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",МАТЧ! ФУТБОЛ 3 HD
+http://tv.ttk.mx:9116
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Футбол
+http://tv.ttk.mx:9065
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",1TV Sport
+https://tv.cdn.xsg.ge/gpb-2tv/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Беларусь 5
+https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/playlist.m3u8
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Turkmen Sport
+http://217.174.225.146/hls/ch004_720/index.m3u8
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Canal Motor
+http://digicom.hls.iptvdc.com/canalmotor/index.m3u8
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Sports Grid
+https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Horse and Country TV
+https://hnc-free-viewlift.amagi.tv/playlist720_lp.m3u8
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",BEK TV Sports
+https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
+#EXTINF:-1  group-title="⛹🏿Спорткомплекс",Primocanale Sport
+https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
 #EXTINF:-1  group-title="🧒Детские",Mr.Bean Cartoon
 https://bl.rutube.ru/livestream/0e9e44725d5d5ab7ee92c10b40215419/index.m3u8?s=x2-KvlIlDO7JTvW9rPHDVA&e=2066519767&scheme=https
 #EXTINF:-1  group-title="🧒Детские",Смайл ТВ
