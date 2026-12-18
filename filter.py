@@ -34,7 +34,6 @@ for config in CONFIGS:
     
     # Заранее очищаем все целевые группы от скрытых символов
     clean_target_groups = [clean_string(g) for g in config["target_groups"]]
-    
     result = ["#EXTM3U"]
     seen_urls = set()
     excluded_count = 0
@@ -42,7 +41,6 @@ for config in CONFIGS:
     for url in config["sources"]:
         print(f"  📥 Обработка источника: {url}")
         req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
-        
         try:
             with urllib.request.urlopen(req, timeout=30) as response:
                 text = response.read().decode('utf-8', errors='ignore')
@@ -60,53 +58,51 @@ for config in CONFIGS:
             if not clean:
                 continue
             
+            # === ПЕРЕНОС ЗАГОЛОВКА #EXTM3U С АТРИБУТАМИ (EPG) ===
+            if clean.startswith('#EXTM3U'):
+                # Если в исходнике есть ссылка на EPG, заменяем стандартный заголовок
+                if 'url-tvg=' in clean or 'x-tvg-url=' in clean:
+                    result[0] = clean
+                continue
+            # ===================================================
+            
             if clean.startswith('#EXTINF'):
                 current_block = [clean]
                 current_group = ""
-                
                 if 'group-title="' in clean:
                     start = clean.find('group-title="') + len('group-title="')
                     end = clean.find('"', start)
                     current_group = clean[start:end]
                 
-                # НОВАЯ ПРОВЕРКА: Если группа в черном списке, сразу пропускаем
+                # Если группа в черном списке, сразу пропускаем
                 if current_group in config.get("exclude_groups", []):
                     is_target = False
                     continue
                 
-                # --- УЛУЧШЕННАЯ ПРОВЕРКА ГРУППЫ (С ОЧИСТКОЙ ОТ СКРЫТЫХ СИМВОЛОВ И ПРОБЕЛОВ) ---
+                # Улучшенная проверка группы (с очисткой от скрытых символов и пробелов)
                 clean_current_group = clean_string(current_group).strip()
-                clean_target_groups = [clean_string(g).strip() for g in config["target_groups"]]
-                
-                # Сравниваем точное совпадение тега, игнорируя лишние пробелы
-                is_target = any(f'group-title="{clean_current_group}"' in g for g in clean_target_groups)
-                # ---------------------------------------------------------------------------------
+                clean_target_groups_check = [clean_string(g).strip() for g in config["target_groups"]]
+                is_target = any(f'group-title="{clean_current_group}"' in g for g in clean_target_groups_check)
                 
                 if current_group in config["group_renames"]:
                     new_group = config["group_renames"][current_group]
                     current_block[0] = current_block[0].replace(f'group-title="{current_group}"', f'group-title="{new_group}"')
                     current_group = new_group
-            
+                    
             elif clean.startswith('#EXTGRP:'):
                 group_name = clean.replace('#EXTGRP:', '').strip()
-                
                 if group_name in config["group_renames"]:
                     group_name = config["group_renames"][group_name]
-                
                 clean_group_name = clean_string(group_name)
-                
                 if any(clean_group_name in clean_string(target) for target in clean_target_groups):
                     is_target = True
-                
-                current_group = group_name
-                
+                    current_group = group_name
                 if len(current_block) > 0 and ',' in current_block[0]:
                     tag, name = current_block[0].split(',', 1)
                     tag = tag.replace('#EXTINF:0', '#EXTINF:-1').replace('#EXTINF:1', '#EXTINF:-1')
                     current_block[0] = f'{tag} group-title="{group_name}",{name}'
-                
                 continue
-            
+                
             elif is_target:
                 current_block.append(clean)
                 if clean.startswith('http://') or clean.startswith('https://'):
@@ -117,32 +113,8 @@ for config in CONFIGS:
                         excluded_count += 1
                         is_target = False
                         continue
-                    
+                        
                     if any(kw.lower() in clean for kw in config.get("exclude_url_keywords", [])):
                         excluded_count += 1
                         is_target = False
                         continue
-                    
-                    if any(current_group == grp and channel_name == ch for grp, ch in config.get("exclude_channels", [])):
-                        excluded_count += 1
-                        is_target = False
-                        continue
-                    
-                    normalized_url = clean.replace('http://', 'https://')
-                    if normalized_url in seen_urls:
-                        excluded_count += 1
-                        is_target = False
-                        continue
-                    
-                    seen_urls.add(normalized_url)
-                    result.extend(current_block)
-                    is_target = False
-    
-    with open(config["output_file"], 'w', encoding='utf-8') as f:
-        f.write('\n'.join(result))
-    
-    unique_count = len([line for line in result if line.startswith('#EXTINF')])
-    print(f"  ✅ Готово! В файл {config['output_file']} добавлено уникальных каналов: {unique_count}")
-    print(f"  🗑️ Отфильтровано (исключено или дубликатов): {excluded_count}")
-
-print("\n🎉 Все плейлисты успешно обновлены!")
