@@ -11,7 +11,7 @@ CONFIGS = [
             'group-title="🔎Познавательные"', 'group-title="🤣Развлекательные"', 'group-title="🎶Музыкальные"', 
             'group-title="⛹🏿Спортивные"',      
             'group-title="🧒Детские"', 'group-title="🎦📺Фильмы 🔹 Сериалы"',
-            'group-title="🎬Kinowalk TV  Not 24-7"', 'group-title="Catcast"', 'group-title="Rutube (VPN)"', 
+            'group-title="🎬Kinowalk TV  Not 24-7"', 'group-title="Rutube (VPN)"', 
             'group-title="Оргтехсервис (VPN)"', 'group-title=""', 'group-title=""',
             'group-title=""', 'group-title=""', 'group-title=""',
             'group-title=""', 'group-title=""', 'group-title=""',
