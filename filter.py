@@ -58,13 +58,15 @@ for config in CONFIGS:
             if not clean:
                 continue
             
-            # === ПЕРЕНОС ЗАГОЛОВКА #EXTM3U С АТРИБУТАМИ (EPG) ===
-            if clean.startswith('#EXTM3U'):
-                # Если в исходнике есть ссылка на EPG, заменяем стандартный заголовок
-                if 'url-tvg=' in clean or 'x-tvg-url=' in clean:
-                    result[0] = clean
+            # === ПЕРЕНОС ЗАГОЛОВКА #EXTM3U ЦЕЛИКОМ ===
+            # Ищем подстроку (in, а не startswith — чтобы BOM не мешал),
+            # и если в строке есть http/https — берём её полностью
+            if '#EXTM3U' in clean and ('http://' in clean or 'https://' in clean):
+                if result[0] == "#EXTM3U":
+                    result[0] = clean_string(clean)   # чистим BOM/мусор существующей функцией
+                    print(f"  🔗 Перенесён заголовок с EPG: {result[0][:100]}...")
                 continue
-            # ===================================================
+            # ==========================================
             
             if clean.startswith('#EXTINF'):
                 current_block = [clean]
