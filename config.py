@@ -3,6 +3,7 @@ CONFIGS = [
         "output_file": "AVBtv.m3u",
         "sources": [
             "https://raw.githubusercontent.com/AVB2055/IPTV1/refs/heads/main/AVBTV.m3u8",
+            "https://raw.githubusercontent.com/AVB2055/IPTV1/refs/heads/main/Kinowalk.m3u8",
             "https://raw.githubusercontent.com/Dimonovich/TV/refs/heads/Dimonovich/FREE/TV"
         ],
         "target_groups": [
